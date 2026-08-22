@@ -2,115 +2,28 @@
 
 @font-face {
   font-family: "ocean";
-  src: url(fonts/Oceanside\ Typewriter.ttf);
+  src: url("fonts/Oceanside Typewriter.ttf");
 }
 
 @font-face {
   font-family: "rem";
-  src: url(fonts/Remingtoned\ Type.ttf);
+  src: url("fonts/Remingtoned Type.ttf");
 }
 
 @font-face {
   font-family: "cursive";
-  src: url(fonts/CassandraPersonalUseRegular-3BjG.ttf);
+  src: url("fonts/CassandraPersonalUseRegular-3BjG.ttf");
 }
 
 @font-face {
   font-family: "Special Elite";
-  src: url(fonts/SpecialElite-Regular.ttf);
+  src: url("fonts/SpecialElite-Regular.ttf");
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-body {
-  background: #000000;
-  height: 100vh;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.sky {
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
-
-.star {
-  position: absolute;
-  background: white;
-  border-radius: 50%;
-  animation: blink infinite;
-}
-
-.star:nth-child(1n) {
-  width: 2px;
-  height: 2px;
-  animation-duration: 2s;
-}
-
-.star:nth-child(2n) {
-  width: 3px;
-  height: 3px;
-  animation-duration: 3s;
-}
-
-.star:nth-child(3n) {
-  width: 1.5px;
-  height: 1.5px;
-  animation-duration: 1.5s;
-}
-
-@keyframes blink {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.2;
-  }
-}
-
-.star:nth-child(1n) {
-  animation-delay: 0.1s;
-}
-.star:nth-child(2n) {
-  animation-delay: 0.12s;
-}
-.star:nth-child(3n) {
-  animation-delay: 0.14s;
-}
-.star:nth-child(4n) {
-  animation-delay: 0.16s;
-}
-.star:nth-child(5n) {
-  animation-delay: 0.18s;
-}
-.star:nth-child(6n) {
-  animation-delay: 0.2s;
-}
-.star:nth-child(7n) {
-  animation-delay: 0.22s;
-}
-.star:nth-child(8n) {
-  animation-delay: 0.24s;
-}
-.star:nth-child(9n) {
-  animation-delay: 0.26s;
-}
-.star:nth-child(10n) {
-  animation-delay: 0.28s;
-}
-
-@media (max-width: 600px) {
-  .star {
-    transform: scale(0.8);
-  }
 }
 
 :root {
@@ -132,23 +45,60 @@ body {
   --border: #000;
 }
 
-.dark {
-  --background: #1a1a1a;
-  --foreground: #f5f5f5;
-  --card: #242424;
-  --card-foreground: #f5f5f5;
-  --primary: #ffdb33;
-  --primary-hover: #ffcc00;
-  --primary-foreground: #000;
-  --secondary: #3a3a3a;
-  --secondary-foreground: #f5f5f5;
-  --muted: #3f3f46;
-  --muted-foreground: #a0a0a0;
-  --accent: #fae583;
-  --accent-foreground: #000;
-  --destructive: #e63946;
-  --destructive-foreground: #fff;
-  --border: #3a3a3a;
+body {
+  background: #000000;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+.sky {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  animation: blink infinite;
+}
+
+.star:nth-child(1n) {
+  width: 2px;
+  height: 2px;
+  animation-duration: 2s;
+  animation-delay: 0.1s;
+}
+
+.star:nth-child(2n) {
+  width: 3px;
+  height: 3px;
+  animation-duration: 3s;
+  animation-delay: 0.12s;
+}
+
+.star:nth-child(3n) {
+  width: 1.5px;
+  height: 1.5px;
+  animation-duration: 1.5s;
+  animation-delay: 0.14s;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
 }
 
 #porty {
@@ -156,22 +106,22 @@ body {
   color: rgb(255, 255, 255);
   letter-spacing: 0.5rem;
   text-align: center;
-  top: 15px;
+  top: 20px;
   left: 50%;
   font-weight: bold;
   transform: translateX(-50%);
   font-family: "rem", sans-serif;
-  padding: 1rem 1rem;
+  padding: 0.8rem 1.2rem;
   border: 2px solid hsl(0, 10%, 82%);
-  box-shadow: -10px 10px 0px rgb(193, 189, 189);
-  font-size: clamp(1rem, 4vw, 2.5rem);
+  box-shadow: -6px 6px 0px rgb(193, 189, 189);
+  font-size: clamp(1.2rem, 3.5vw, 2.5rem);
   background-color: transparent;
-  flex-wrap: nowrap;
   display: flex;
-  cursor: none;
-  text-align: center;
+  cursor: default;
   justify-content: center;
   align-items: center;
+  white-space: nowrap;
+  z-index: 10;
 }
 
 #porty span {
@@ -185,7 +135,7 @@ body {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
   }
 }
 
@@ -199,8 +149,9 @@ body {
   width: 100px;
   height: 2px;
   transform: rotate(45deg);
-  animation: shoot 1s ease-in-out infinite;
+  animation: shoot 1s ease-in-out forwards;
   opacity: 0;
+  pointer-events: none;
 }
 
 @keyframes shoot {
@@ -212,22 +163,22 @@ body {
     opacity: 0.5;
   }
   100% {
-    transform: translateX(500px) translateY(500px) rotate(45deg);
+    transform: translateX(300px) translateY(300px) rotate(45deg);
     opacity: 0;
   }
 }
 
 .sentence {
-  /*display: flex;*/
   color: #e2e1da;
   position: absolute;
   left: 50%;
-  top: 26%;
-  font-size: clamp(1.5rem, 4vw, 3rem);
-  font-family: ocean;
+  top: 22%;
+  font-size: clamp(1.4rem, 4vw, 3rem);
+  font-family: "ocean", serif;
   transform: translate(-50%, -50%);
-  cursor: none;
-  flex-wrap: nowrap;
+  cursor: default;
+  white-space: nowrap;
+  z-index: 10;
 }
 
 .last-word {
@@ -236,57 +187,31 @@ body {
   overflow: hidden;
   display: inline-block;
   width: 0ch;
-  /*animation: blink 0.7s step-end infinite;*/
   vertical-align: bottom;
 }
 
 .button-container {
   display: flex;
-  gap: 2vw;
-  position: absolute;
-  left: 50%;
-  top: 75%;
-  transform: translate(-50%, -50%);
-}
-
-/*@media (max-width: 600px) {
-  .button-container {
-    flex-direction: row;
-    gap: 1vh;
-  }
-  button {
-    padding: 2vh 8vw;
-    font-size: 3vw;
-  }
-}
-
-@media (max-width: 600px) {
-  .button-container {
-    flex-direction: row;
-    gap: 1vh;
-  }
-  button {
-    padding: 2vh 8vw;
-    font-size: auto;
-  }
-}*/
-
-.button-container {
-  display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: clamp(15px, 3vw, 30px);
+  position: absolute;
+  left: 50%;
+  top: 78%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  width: auto;
 }
 
 .btn,
 .btn2 {
-  font-family: "special elite", cursive;
+  font-family: "Special Elite", cursive;
   font-style: italic;
-  font-size: 25px;
+  font-size: clamp(16px, 2vw, 25px);
   color: white;
   background: transparent;
   border: 2px solid white;
-  padding: 12px 30px;
+  padding: 10px 24px;
   border-radius: 8px;
   letter-spacing: 1px;
   cursor: pointer;
@@ -303,10 +228,10 @@ body {
 
 .btn2 {
   border-radius: 50%;
-  width: 50px;
-  height: 50px;
+  width: clamp(42px, 5vw, 50px);
+  height: clamp(42px, 5vw, 50px);
   padding: 0;
-  font-size: 18px;
+  font-size: clamp(16px, 2vw, 18px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -325,13 +250,14 @@ dialog {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  /*background-color: #3a3737;
+  margin: 0;
+  padding: 0;
   border: none;
-  height: 60vh;
-  width: 75vh;
-  z-index: 1000;
-  border-radius: 12px;
-  cursor: default;*/
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
 }
 
 #main-dialog {
@@ -343,7 +269,8 @@ dialog {
   box-shadow: 0 0 15px white;
   font-family: "Courier New", monospace;
   width: 500px;
-  max-width: 80vw;
+  max-width: 90vw;
+  max-height: 85vh;
   animation: portfolioDialogEnter 0.4s ease forwards;
   display: none;
   flex-direction: column;
@@ -366,10 +293,10 @@ dialog {
   padding: 8px 12px;
   border-bottom: 1px solid white;
   font-weight: bold;
-  /*overflow: hidden;*/
   flex-shrink: 0;
   font-size: 1.25rem;
   box-shadow: 0 0 5px white;
+  cursor: move;
 }
 
 #about-me {
@@ -385,8 +312,10 @@ dialog {
   font-size: 1rem;
   cursor: pointer;
   font-weight: bold;
+  padding: 2px 8px;
   transition: 0.2s;
 }
+
 #close-i-button:hover {
   color: black;
   background-color: white;
@@ -394,49 +323,24 @@ dialog {
 }
 
 #content-dialog {
-  padding: 15px;
-  font-size: 1.2rem;
-  line-height: 1.5rem;
+  padding: 18px;
+  font-size: 1.1rem;
+  line-height: 1.6rem;
   color: #eee;
   flex: 1;
-  overflow: auto;
+  overflow-y: auto;
 }
 
 #content-dialog b {
   color: white;
   text-shadow: 0 0 5px white;
 }
-/*#skills-header {
-  background-color: #333;
-  font-family: libre;
-  font-size: 20px;
-  color: #dedede;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 5px;
-  font-weight: bold;
-  border-radius: 12px;
-  letter-spacing: 3;
-  word-spacing: 2.5;
-}*/
-
-#close-skills-button {
-  background-color: transparent;
-  color: #fff;
-  border: none;
-  font-family: monospace;
-  font-size: 20px;
-  cursor: pointer;
-  margin-left: auto;
-  padding: 5px 10px;
-  align-items: center;
-  justify-content: center;
-}
 
 #skills-dialog {
   height: 550px;
   width: 600px;
+  max-width: 95vw;
+  max-height: 90vh;
   overflow: hidden;
   background: linear-gradient(
     135deg,
@@ -453,65 +357,92 @@ dialog {
   font-family: "Special Elite", cursive;
   box-shadow: 0 0 10px white, 0 0 20px rgba(255, 255, 255, 0.5);
   animation: portfolioDialogEnter 0.4s ease forwards;
-  flex-direction: column;
-}
-
-#close-skills-button:hover,
-#close-text-button:hover {
-  color: #666363;
-}
-
-#options {
-  background: rgba(0, 0, 0, 0.85);
-  border: 2px solid white;
-  border-radius: 12px;
-  padding: 0;
-  color: white;
-  font-family: "Special Elite", cursive;
-  box-shadow: 0 0 10px white, 0 0 20px rgba(255, 255, 255, 0.5);
-  width: clamp(250px, 40vw, 600px);
-  height: 20vh;
-  animation: portfolioDialogEnter 0.6s ease forwards;
-  flex-direction: column;
-  flex-wrap: wrap;
-}
-
-.optionss {
-  font-family: "Special Elite", cursive;
-  background: transparent;
-  border: 2px solid white;
-  border-radius: 6px;
-  color: white;
-  /*padding: 8px 14px;
-  font-size: 16px;*/
-  letter-spacing: 1px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 0 5px white;
-  font-size: clamp(0.8rem, 2vw, 1.2rem);
-  padding: clamp(6px, 1vw, 12px);
-}
-
-#options {
   display: none;
+  flex-direction: column;
 }
 
-#options[open] {
+#skills-dialog[open] {
   display: flex;
 }
 
-#options-header,
 #skills-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   background: rgba(255, 255, 255, 0.05);
   padding: 8px 12px;
-  border-bottom: 1px solid white;
+  border-bottom: 1px solid #2cff05;
+  cursor: move;
 }
 
-#options-title,
 #skills-title {
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+#close-skills-button {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-family: monospace;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 2px 8px;
+}
+
+#close-skills-button:hover {
+  color: #2cff05;
+}
+
+#skills-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  touch-action: none;
+}
+
+#options {
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid white;
+  border-radius: 12px;
+  padding: 0;
+  color: white;
+  font-family: "Special Elite", cursive;
+  box-shadow: 0 0 10px white, 0 0 20px rgba(255, 255, 255, 0.5);
+  width: clamp(280px, 50vw, 550px);
+  min-height: 160px;
+  max-width: 90vw;
+  animation: portfolioDialogEnter 0.4s ease forwards;
+  display: none;
+  flex-direction: column;
+}
+
+#options[open] {
+  display: flex;
+}
+
+#options-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 8px 12px;
+  border-bottom: 1px solid white;
+  cursor: move;
+}
+
+#options-title {
   font-size: 18px;
   letter-spacing: 1px;
 }
@@ -521,15 +452,34 @@ dialog {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: clamp(4rem, 4vw, 12rem);
+  gap: clamp(1rem, 3vw, 3rem);
+  padding: 20px;
+  flex-wrap: wrap;
 }
 
-#options.closing {
-  animation: portfolioDialogExit 0.4s ease forwards;
+.optionss {
+  font-family: "Special Elite", cursive;
+  background: transparent;
+  border: 2px solid white;
+  border-radius: 6px;
+  color: white;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 5px white;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  padding: 10px 18px;
 }
 
-#skills-dialog.closing {
+#main-dialog.closing,
+#options.closing,
+#skills-dialog.closing,
+#text-dialog.closing,
+#cert-dialog.closing,
+#blogs-dialog.closing,
+.first-impression-dialog.closing {
   animation: portfolioDialogExit 0.4s ease forwards;
+  pointer-events: none;
 }
 
 #close-options-button {
@@ -562,82 +512,87 @@ dialog {
 }
 
 #text-dialog,
-#cert-dialog {
+#cert-dialog,
+#blogs-dialog {
   display: none;
   font-family: "Courier New", monospace;
   font-size: 1rem;
   border-radius: 10px;
   padding: 0;
-  max-width: 400px;
-  width: 80%;
-  transform: translate(-50%, -50%) scale(0.8);
-  position: fixed;
+  width: 420px;
+  max-width: 90vw;
+  max-height: 85vh;
+  position: absolute;
   top: 50%;
   left: 50%;
-  opacity: 0;
-  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: translate(-50%, -50%);
+  animation: portfolioDialogEnter 0.4s ease forwards;
+  flex-direction: column;
 }
-#text-header,
-#cert-header {
-  font-weight: bold;
+
+#text-dialog[open],
+#cert-dialog[open],
+#blogs-dialog[open] {
+  display: flex;
 }
 
 #text-dialog {
   border: 2px solid #ff3131;
   box-shadow: 0 0 15px #ff3131;
   color: #ff3131;
-  background: rgba(25, 10, 13, 0.9);
-  animation: portfolioDialogEnter 0.4s ease forwards;
-}
-
-#text-dialog.closing {
-  animation: portfolioDialogExit 0.4s ease forwards;
+  background: rgba(25, 10, 13, 0.95);
 }
 
 #cert-dialog {
   border: 2px solid #00f0ff;
   box-shadow: 0 0 15px #00f0ff;
   color: #0ff;
-  background: rgba(10, 10, 25, 0.9);
-  animation: portfolioDialogEnter 0.4s ease forwards;
+  background: rgba(10, 10, 25, 0.95);
 }
 
-#cert-dialog.closing {
-  animation: portfolioDialogExit 0.4s ease forwards;
-}
-
-#text-dialog[open],
-#cert-dialog[open] {
-  display: block;
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
+#blogs-dialog {
+  border: 2px solid #ffcc00;
+  box-shadow: 0 0 15px #ffcc00;
+  color: #ffcc00;
+  background: rgba(25, 20, 10, 0.95);
 }
 
 #text-header,
-#cert-header {
+#cert-header,
+#blogs-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px;
+  padding: 10px 14px;
+  font-weight: bold;
+  cursor: move;
 }
 
 #text-header {
   border-bottom: 1px solid #ff3131;
   background: rgba(25, 10, 13, 0.9);
 }
+
 #cert-header {
   border-bottom: 1px solid #0ff;
   background: rgba(0, 255, 255, 0.1);
 }
 
+#blogs-header {
+  border-bottom: 1px solid #ffcc00;
+  background: rgba(255, 204, 0, 0.1);
+}
+
 #close-text-button,
-#close-cert-button {
+#close-cert-button,
+#close-blogs-button {
   background: transparent;
   border: none;
   font-size: 1.2rem;
   cursor: pointer;
   transition: color 0.2s;
 }
+
 #close-text-button {
   color: #ff3131;
 }
@@ -646,22 +601,48 @@ dialog {
   color: #0ff;
 }
 
+#close-blogs-button {
+  color: #ffcc00;
+}
+
 #close-text-button:hover,
-#close-cert-button:hover {
+#close-cert-button:hover,
+#close-blogs-button:hover {
   color: #fff;
+}
+
+#text-content,
+#cert-content,
+#blogs-content {
+  padding: 15px 20px;
+  overflow-y: auto;
+}
+
+#blogs-content {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.blogs-subtext {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #ddd;
 }
 
 #text-list,
 #cert-list {
   list-style: none;
-  padding: 15px;
+  padding: 5px;
   margin: 0;
 }
-#text-list li,
-#cert-list li {
-  padding: 4px 0;
-  border-left: 2px solid #0ff;
-  padding-left: 8px;
+
+.txt-item,
+.crt-item {
+  padding: 6px 0;
+  border-left: 2px solid currentColor;
+  padding-left: 10px;
+  margin-bottom: 6px;
+  line-height: 1.4;
 }
 
 .first-impression-dialog {
@@ -671,13 +652,13 @@ dialog {
   transform: translate(-50%, -50%);
   background-color: #3a3737;
   border: 1px solid #000;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-  height: 75vh;
-  width: 75vh;
-  /*z-index: 900;*/
-  border-radius: 5px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  height: min(75vh, 600px);
+  width: min(75vh, 600px);
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 10px;
   cursor: default;
-  /*flex-direction: column;*/
   background: linear-gradient(
     165deg,
     #555 0%,
@@ -686,78 +667,14 @@ dialog {
     #222 92%,
     #444 100%
   );
-}
-
-#FirstImpressionDialog::backdrop {
-  background-color: rgba(0, 0, 0, 0.4);
-  backdrop-filter: blur(5px);
-}
-
-.image-container {
-  position: relative;
-  width: 100%;
-  height: 30%;
   display: flex;
-  /*flex-direction: row;*/
-  /*margin: 0;*/
-  /*padding: 5vh;*/
-  justify-content: center;
-  align-items: center;
-}
-
-.first-impression-photo {
-  position: absolute;
-  /*right: 50%;*/
-  display: flex;
-  width: 90%;
-  height: 80%;
-  /*top: 20%;*/
-  /*transform: translate(-50%, -50%);*/
-  align-items: center;
-  justify-content: center;
-  /*display: grid;*/
-  object-fit: contain;
-}
-
-.side-div {
-  position: relative;
-  display: flex;
-  /*top: 15%;*/
-  font-size: 3rem;
-  font-weight: 600px;
-  color: #fff;
-  font-family: "cursive", sans-serif;
-  z-index: 1000;
-  opacity: 0;
-}
-
-.paragraph-container {
-  position: absolute;
-  align-items: center;
-  justify-content: center;
-  top: 30%;
-  flex-wrap: wrap;
-  /*transform: translate(50%, 50%);*/
-  font-size: 1.4rem;
-  padding: 2vh;
-  color: #fff;
-  /*letter-spacing: auto;*/
-  line-height: 3.8vh;
-  word-spacing: 2px;
-  font-family: "ocean", serif;
-  text-align: center;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex: 1;
+  flex-direction: column;
   overflow: hidden;
+  z-index: 100;
 }
 
-.paragraph {
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  height: 100%;
+.first-impression-dialog:not([open]) {
+  display: none !important;
 }
 
 .first-impression-container {
@@ -766,65 +683,111 @@ dialog {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  padding: 2vh;
   height: 100%;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.first-impression-photo {
+  max-height: 100%;
+  max-width: 70%;
+  object-fit: contain;
+  transition: transform 0.8s ease-in-out, opacity 0.8s ease-out;
+}
+
+.side-div {
+  position: relative;
+  display: flex;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #fff;
+  font-family: "cursive", sans-serif;
+  z-index: 10;
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
 }
 
 .side-div.in {
-  transform: translateX(-500%);
-}
-.side-div.fy {
-  transform: translateX(500%);
+  transform: translateX(-300%);
 }
 
-.side-div,
-.first-impression-photo {
-  transition: transform 1s ease-out, opacity 0.8s ease-out;
+.side-div.fy {
+  transform: translateX(300%);
 }
 
 .image-container:hover .first-impression-photo {
-  transform: scale(1.3, 1.3);
-
-  transition: transform 0.8s ease-in-out, opacity 1s ease-out;
+  transform: scale(1.15);
   opacity: 0.3;
 }
 
 .image-container:hover .side-div.in {
-  transform: translateX(-50%);
-}
-
-.image-container:hover .side-div.fy {
-  transform: translateX(50%);
-}
-
-.image-container:hover .side-div.in,
-.image-container:hover .side-div.fy {
-  transition: transform 0.8s ease-in, opacity 1s ease-in;
+  transform: translateX(-30%);
   opacity: 1;
+}
+
+.image-container:hover .side-div.fy {
+  transform: translateX(30%);
+  opacity: 1;
+}
+
+.paragraph-container {
+  font-size: clamp(0.95rem, 2vw, 1.25rem);
+  color: #fff;
+  line-height: 1.5;
+  font-family: "ocean", serif;
+  text-align: center;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  overflow-y: auto;
+}
+
+.paragraph {
+  text-align: center;
+  width: 100%;
+}
+
+.intro-legend {
+  list-style: none;
+  margin-top: 0.8rem;
+  text-align: center;
+}
+
+.intro-legend li {
+  margin: 4px 0;
 }
 
 .ribbon-container {
   display: flex;
-  position: relative;
   justify-content: center;
-  margin-top: 1rem; /* space between paragraph and ribbon */
-  bottom: 8%;
-}
-
-.ribbon {
+  align-items: center;
+  margin-top: 0.5rem;
+  width: 100%;
   height: 40px;
-  width: 100px;
-  position: absolute;
-  cursor: pointer;
 }
 
 .ribbon {
+  height: 36px;
+  width: auto;
+  cursor: pointer;
   transition: filter 0.3s ease, transform 0.3s ease;
 }
 
 .ribbon:hover {
-  filter: drop-shadow(0 0 3px white) drop-shadow(0 0 6px white);
-  transform: scale(1.02);
+  filter: drop-shadow(0 0 5px white) drop-shadow(0 0 10px white);
+  transform: scale(1.08);
 }
 
 .first-impression-dialog.first-load {
@@ -837,7 +800,7 @@ dialog {
 
 @keyframes portfolioDialogEnter {
   from {
-    transform: translate(-50%, -60%) scale(0.9);
+    transform: translate(-50%, -60%) scale(0.85);
     opacity: 0;
   }
   to {
@@ -852,20 +815,21 @@ dialog {
     opacity: 1;
   }
   to {
-    transform: translate(-50%, -60%) scale(0.9);
+    transform: translate(-50%, -60%) scale(0.85);
     opacity: 0;
   }
 }
 
 .comet {
   position: fixed;
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
   background: linear-gradient(90deg, white, #ccc, #666, black);
   border-radius: 50%;
   pointer-events: none;
   box-shadow: 0 0 3px rgba(255, 255, 255, 0.8), 0 0 5px rgba(255, 255, 255, 0.6);
   animation: tail 0.25s linear forwards;
+  z-index: 9999;
 }
 
 @keyframes tail {
@@ -874,25 +838,27 @@ dialog {
     opacity: 1;
   }
   100% {
-    transform: scale(0.6) translateX(-8px);
+    transform: scale(0.5) translateX(-8px);
     opacity: 0;
   }
 }
 
 #quote-container {
   font-family: "Courier New", monospace;
-  font-size: clamp(0.8rem, 4vw, 2rem);
+  font-size: clamp(0.9rem, 2.5vw, 1.8rem);
   color: white;
   display: flex;
   text-shadow: 0 0 10px white, 0 0 20px white;
   white-space: nowrap;
   align-items: center;
+  justify-content: center;
   font-weight: bold;
-  position: fixed;
-  top: 50%;
+  position: absolute;
+  top: 48%;
   left: 50%;
   transform: translate(-50%, -50%);
-  will-change: transform;
+  z-index: 10;
+  pointer-events: none;
 }
 
 #quote-text {
@@ -930,481 +896,112 @@ dialog {
   }
 }
 
-@media (max-width: 375px) {
+/* Clear Responsive Breakpoints */
+
+/* Mobile Devices (<600px) */
+@media (max-width: 600px) {
   #porty {
-    font-size: 1.5rem;
-    padding: 0.5rem;
-    top: 10px;
+    font-size: 1.3rem;
+    padding: 0.5rem 0.8rem;
+    top: 15px;
+    letter-spacing: 0.3rem;
   }
 
   .sentence {
-    font-size: 1rem;
-    top: 20%;
-  }
-
-  #quote-text {
-    font-size: 0.95rem;
-    white-space: nowrap;
-  }
-
-  #quote-container {
-    position: relative;
-    height: 1.5em;
-    top: 40%;
-    left: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .button-container {
-    flex-direction: column;
-    gap: 3vh;
-    top: 80%;
-  }
-
-  .btn,
-  .btn2 {
-    font-size: 1rem;
-    padding: 10px 20px;
-  }
-
-  #options {
-    height: 20%;
-    width: 70%;
-    /*max-height: 80vh;*/
-  }
-
-  #skills-dialog {
-    height: 60%;
-    width: 90%;
-  }
-
-  #options-header,
-  #options-content {
-    font: 0.4rem;
-    gap: 2rem;
-  }
-
-  #main-dialog {
-    height: auto;
-    width: 90%;
-    font: 0.5rem;
-  }
-
-  #main-dialog #header {
-    font-size: 0.8rem;
-  }
-
-  #content-dialog {
-    font-size: 0.8rem;
-  }
-
-  .first-impression-dialog {
-    width: 90%;
-    max-width: 600px;
-    padding: 1rem;
-    height: 50%;
-    max-height: 100vh;
-    border-radius: 10px;
-  }
-
-  .first-impression-container {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .image-container {
-    display: flex;
-    height: auto;
-    align-items: center;
-    justify-content: center;
-    /*margin-bottom: 1rem;*/
-    top: 1%;
-  }
-
-  .first-impression-photo {
-    max-width: 20%;
-    height: auto;
-  }
-
-  .paragraph-container {
-    font-size: 0.7rem;
-    line-height: 1.4;
-    top: 35%;
-    padding: 0 0.5rem;
-  }
-
-  .side-div {
     font-size: 1.2rem;
-    padding: 0.2rem;
-  }
-
-  .ribbon-container {
-    margin-top: 1rem;
-    bottom: 4%;
-  }
-
-  .ribbon {
-    max-width: 50px;
-    height: 20px;
-  }
-}
-@media (max-width: 425px) {
-  #porty {
-    font-size: 1.5rem;
-    padding: 0.5rem;
-    top: 10px;
-  }
-
-  .sentence {
-    font-size: 1rem;
     top: 20%;
   }
 
-  #quote-text {
-    font-size: 0.95rem;
-    white-space: nowrap;
-  }
-
   #quote-container {
-    position: relative;
-    height: 1.5em;
-    top: 40%;
-    left: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    top: 45%;
+    font-size: 0.9rem;
   }
 
   .button-container {
     flex-direction: column;
-    gap: 3vh;
+    gap: 12px;
     top: 80%;
+    width: 80%;
   }
 
-  .btn,
-  .btn2 {
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 10px 15px;
     font-size: 1rem;
-    padding: 10px 20px;
   }
 
-  #options {
-    height: 20%;
-    width: 90%;
-    /*max-height: 80vh;*/
+  .btn2 {
+    width: 45px;
+    height: 45px;
+    font-size: 1rem;
   }
+
   #skills-dialog {
-    height: 60%;
-    width: 90%;
+    height: 450px;
+    width: 95vw;
   }
 
   #options-content {
-    font: 0.5rem;
-    gap: 1rem;
-  }
-
-  #main-dialog {
-    height: auto;
-    width: 90%;
-    font: 0.5rem;
-  }
-
-  #main-dialog #header {
-    font-size: 0.8rem;
-  }
-
-  #content-dialog {
-    font-size: 0.8rem;
-  }
-
-  .first-impression-dialog {
-    width: 90%;
-    max-width: 600px;
-    padding: 1rem;
-    height: 70%;
-    max-height: 100vh;
-    border-radius: 10px;
-  }
-
-  .first-impression-container {
     flex-direction: column;
-    align-items: center;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .optionss {
+    width: 100%;
     text-align: center;
   }
 
-  .image-container {
-    display: flex;
-    height: auto;
-    align-items: center;
-    justify-content: center;
-    /*margin-bottom: 1rem;*/
-    top: 1%;
+  .first-impression-dialog {
+    width: 92vw;
+    height: 80vh;
+    padding: 0;
   }
 
-  .first-impression-photo {
-    max-width: 20%;
-    height: auto;
+  .first-impression-container {
+    padding: 1rem;
+  }
+
+  .image-container {
+    height: 20%;
   }
 
   .paragraph-container {
-    font-size: 0.5rem;
-    line-height: 1.4;
-    top: 35%;
-    padding: 0 0.5rem;
-  }
-
-  .side-div {
-    font-size: 1.2rem;
+    font-size: 0.85rem;
+    line-height: 1.35;
     padding: 0.2rem;
   }
 
-  .ribbon-container {
-    margin-top: 1rem;
-    bottom: 5%;
-  }
-
-  .ribbon {
-    max-width: 40px;
-    height: 10px;
+  .side-div {
+    font-size: 1.5rem;
   }
 }
 
-@media (max-width: 768px) and (max-width: 1024px){
+/* Tablet Devices (600px to 1024px) */
+@media (min-width: 601px) and (max-width: 1024px) {
   #porty {
-    font-size: 1.5rem;
-    padding: 0.5rem;
-    top: 10px;
+    font-size: 1.8rem;
+    top: 20px;
   }
 
   .sentence {
-    font-size: 1rem;
-    top: 20%;
-  }
-
-  #quote-text {
-    font-size: 0.95rem;
-    white-space: nowrap;
-  }
-
-  #quote-container {
-    position: relative;
-    height: 1.5em;
-    top: 40%;
-    left: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    font-size: 1.8rem;
+    top: 22%;
   }
 
   .button-container {
-    flex-direction: column;
-    gap: 3vh;
-    top: 80%;
+    gap: 20px;
+    top: 78%;
   }
 
-  .btn,
-  .btn2 {
-    font-size: 1rem;
-    padding: 10px 20px;
-  }
-
-  #options {
-    height: 20%;
-    width: 70%;
-    /*max-height: 80vh;*/
-  }
   #skills-dialog {
-    height: 60%;
-    width: 90%;
-  }
-  #options-header #options-content {
-    font: 0.5rem;
-    gap: 2rem;
-  }
-
-  #main-dialog {
-    height: auto;
-    width: 90%;
-    font: 0.5rem;
-  }
-
-  #main-dialog #header {
-    font-size: 0.8rem;
-  }
-
-  #content-dialog {
-    font-size: 0.8rem;
+    width: 85vw;
+    height: 500px;
   }
 
   .first-impression-dialog {
-    width: 70%;
-    max-width: 600px;
-    padding: 1rem;
-    height: 50%;
-    max-height: 100vh;
-    border-radius: 10px;
-  }
-
-  .first-impression-container {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .image-container {
-    display: flex;
-    height: auto;
-    align-items: center;
-    justify-content: center;
-    /*margin-bottom: 1rem;*/
-    top: 1%;
-  }
-
-  .first-impression-photo {
-    max-width: 20%;
-    height: auto;
-  }
-
-  .paragraph-container {
-    font-size: 0.7rem;
-    line-height: 1.4;
-    top: 40%;
-    padding: 0 0.5rem;
-  }
-
-  .side-div {
-    font-size: 1.2rem;
-    padding: 0.2rem;
-  }
-
-  .ribbon-container {
-    margin-top: 1rem;
-    bottom: 5%;
-  }
-
-  .ribbon {
-    max-width: 50px;
-    height: 20px;
-  }
-}
-
-@media (max-width: 1024px) {
-  #porty {
-    font-size: 1.5rem;
-    padding: 0.5rem;
-    top: 10px;
-  }
-
-  .sentence {
-    font-size: 1rem;
-    top: 20%;
-  }
-
-  #quote-text {
-    font-size: 0.95rem;
-    white-space: nowrap;
-  }
-
-  #quote-container {
-    position: relative;
-    height: 1.5em;
-    top: 40%;
-    left: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .button-container {
-    flex-direction: column;
-    gap: 3vh;
-    top: 80%;
-  }
-
-  .btn,
-  .btn2 {
-    font-size: 1rem;
-    padding: 10px 20px;
-  }
-
-  #options {
-    height: 20%;
-    width: 70%;
-    /*max-height: 80vh;*/
-  }
-  #skills-dialog {
-    height: 60%;
-    width: 90%;
-  }
-  #options-header #options-content {
-    font: 0.5rem;
-    gap: 2rem;
-  }
-
-  #main-dialog {
-    height: auto;
-    width: 90%;
-    font: 0.5rem;
-  }
-
-  #main-dialog #header {
-    font-size: 0.8rem;
-  }
-
-  #content-dialog {
-    font-size: 0.8rem;
-  }
-
-  .first-impression-dialog {
-    width: 90%;
-    max-width: 600px;
-    padding: 1rem;
-    height: 50%;
-    max-height: 100vh;
-    border-radius: 10px;
-  }
-
-  .first-impression-container {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .image-container {
-    display: flex;
-    height: auto;
-    align-items: center;
-    justify-content: center;
-    /*margin-bottom: 1rem;*/
-    top: 1%;
-  }
-
-  .first-impression-photo {
-    max-width: 20%;
-    height: auto;
-  }
-
-  .paragraph-container {
-    font-size: 0.7rem;
-    line-height: 1.4;
-    top: 35%;
-    padding: 0 0.5rem;
-  }
-
-  .side-div {
-    font-size: 1.2rem;
-    padding: 0.2rem;
-  }
-
-  .ribbon-container {
-    margin-top: 1rem;
-    bottom: 5%;
-  }
-
-  .ribbon {
-    max-width: 50px;
-    height: 20px;
+    width: 80vw;
+    height: 70vh;
   }
 }

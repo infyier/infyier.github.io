@@ -16,7 +16,7 @@
       </div>
       <div class="button-container">
         <button class="btn" id="Play" tabindex="1">Start</button>
-        <button class="btn2" id="i" tabindex="2">i</button>
+        <button class="btn2" id="i" tabindex="2" aria-label="About me">i</button>
         <button class="btn" id="Blogs" tabindex="3">Blogs</button>
       </div>
       <div id="quote-container">
@@ -27,7 +27,7 @@
           <div id="main-dialog-header">
             <header id="header">
               <span id="about-me">ⓘ About me</span>
-                <button id="close-i-button">X</button>
+              <button id="close-i-button" aria-label="Close">X</button>
             </header>
           </div>
           <div id="content-dialog">
@@ -48,7 +48,7 @@
         <dialog id="skills-dialog">
           <header id="skills-header">
             <span id="skills-title">📝My Tech Stack (.game)</span>
-            <button id="close-skills-button">X</button>
+            <button id="close-skills-button" aria-label="Close">X</button>
           </header>
           <div id="skills-content">
             <canvas id="game-canvas"></canvas>
@@ -59,7 +59,7 @@
         <dialog id="options" class="optional">
           <header id="options-header">
             <span id="options-title">⚙️Options</span>
-            <button id="close-options-button">X</button>
+            <button id="close-options-button" aria-label="Close">X</button>
           </header>
           <div id="options-content">
             <button id="dottxt" class="optionss"><u>.txt</u></button>
@@ -72,16 +72,16 @@
         <dialog id="text-dialog">
           <header id="text-header">
             <span id="text-title">📜My Tech Stack (.txt)</span>
-            <button id="close-text-button">X</button>
+            <button id="close-text-button" aria-label="Close">X</button>
           </header>
           <div id="text-content">
             <ul id="text-list">
-              <p id="txt-list">> HTML</p>
-              <p id="txt-list">> CSS</p>
-              <p id="txt-list">> JavaScript</p>
-              <p id="txt-list">> React</p>
-              <p id="txt-list">> Node.js</p>
-              <p id="txt-list">> (will update as I learn)...</p>
+              <li class="txt-item">> HTML</li>
+              <li class="txt-item">> CSS</li>
+              <li class="txt-item">> JavaScript</li>
+              <li class="txt-item">> React</li>
+              <li class="txt-item">> Node.js</li>
+              <li class="txt-item">> (will update as I learn)...</li>
             </ul>
           </div>
         </dialog>
@@ -90,20 +90,30 @@
         <dialog id="cert-dialog">
           <header id="cert-header">
             <span id="cert-title">📜Certifications (.txt)</span>
-            <button id="close-cert-button">X</button>
+            <button id="close-cert-button" aria-label="Close">X</button>
           </header>
           <div id="cert-content">
             <ul id="cert-list">
-              <p id="crt-list">> Deloitte Australia - Cyber Job Simulation</p>
-              <br />
-              <p id="crt-list">
+              <li class="crt-item">> Deloitte Australia - Cyber Job Simulation</li>
+              <li class="crt-item">
                 > Deloitte Australia - Data Analytics Job Simulation
-              </p>
-              <br />
-              <p id="crt-list">
+              </li>
+              <li class="crt-item">
                 > Deloitte Australia - Technology Job Simulation
-              </p>
+              </li>
             </ul>
+          </div>
+        </dialog>
+      </div>
+      <div>
+        <dialog id="blogs-dialog">
+          <header id="blogs-header">
+            <span id="blogs-title">📝Blogs</span>
+            <button id="close-blogs-button" aria-label="Close">X</button>
+          </header>
+          <div id="blogs-content">
+            <p>🚧 <b>Under Construction</b> (always)</p>
+            <p class="blogs-subtext">Check back soon for articles, tutorials, and tech ramblings!</p>
           </div>
         </dialog>
       </div>
@@ -116,30 +126,28 @@
                 class="first-impression-photo"
                 src="photos/for webby.png"
                 alt="First Impression"
-              >
+              />
               <div class="side-div fy">fy</div>
             </div>
             <div class="paragraph-container">
-              <p class="paragraph">
-                my professional un-professional portfolio!<br> This
-                site is a fun yet functional showcase I’ve built using HTML,
-                CSS, and JavaScript — mixing creativity with code to give you a
-                glimpse of who I am and what I do. <br><br>
-               <ul>
-                  <p>[Start] – dive into my skills and certifications</p>
-                  <p>["i"] – a little about me</p>
-                  <p>[Blogs] – under construction(always)</p>
+              <div class="paragraph">
+                my professional un-professional portfolio!<br />
+                This site is a fun yet functional showcase I’ve built using HTML, CSS, and JavaScript — mixing creativity with code to give you a glimpse of who I am and what I do. <br /><br />
+                <ul class="intro-legend">
+                  <li>[Start] – dive into my skills and certifications</li>
+                  <li>["i"] – a little about me</li>
+                  <li>[Blogs] – under construction(always)</li>
                 </ul>
-              </p>
+              </div>
             </div>
             <div class="ribbon-container" id="rbn">
               <img
                 class="ribbon"
                 src="photos/ribbon.png"
-                alt="Ribbon"
-                id="rbbn">
+                alt="Close dialog ribbon"
+                id="rbbn"
+              />
             </div>
-            
           </div>
         </dialog>
       </div>
